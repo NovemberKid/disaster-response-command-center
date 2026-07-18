@@ -1,0 +1,30 @@
+.layout {
+
+    display: grid;
+
+    grid-template-columns: 260px minmax(0,1fr);
+
+    min-height: 100vh;
+
+    background: #07090d;
+}
+
+.main-section {
+
+    display: flex;
+
+    flex-direction: column;
+
+    min-width: 0;
+}
+
+.page-content {
+
+    flex: 1;
+
+    padding: 32px;
+
+    overflow-y: auto;
+
+    overflow-x: hidden;
+}

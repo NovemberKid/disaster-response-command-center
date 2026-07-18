@@ -1,0 +1,25 @@
+Disaster Response Command Center Report
+
+Video Name : wildlife_sample4.mp4
+Generated On : 18 Jul 2026, 04:47 PM
+
+Statistics
+-------------------------
+Frames Analyzed : 19
+Maximum People : 0
+Average People : 0.0
+Maximum Vehicles : 0
+Average Vehicles : 0.0
+
+Peak Objects
+-------------------------
+Zebra : 6
+Elephant : 13
+Sheep : 19
+Cow : 6
+
+Risk Analysis
+-------------------------
+Crowd Density : Low
+Traffic Level : Low
+Overall Risk : Low

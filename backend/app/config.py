@@ -1,0 +1,9 @@
+# Crowd Thresholds
+PEOPLE_LOW = 5
+PEOPLE_MEDIUM = 15
+PEOPLE_HIGH = 30
+
+# Traffic Thresholds
+VEHICLES_LOW = 3
+VEHICLES_MEDIUM = 10
+VEHICLES_HIGH = 20
