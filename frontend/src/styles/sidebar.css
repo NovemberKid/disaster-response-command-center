@@ -1,6 +1,6 @@
 .sidebar {
     background: #0b0f14;
-    border-right: 1px solid rgba(255,255,255,.06);
+    border-right: 1px solid rgba(255, 255, 255, 0.06);
 
     display: flex;
     flex-direction: column;
@@ -18,7 +18,7 @@
 .sidebar-logo p {
     margin-top: 6px;
     color: #808a96;
-    font-size: .9rem;
+    font-size: 0.9rem;
 }
 
 .sidebar-nav {
@@ -29,41 +29,42 @@
 }
 
 .nav-item {
-
     display: block;
-
     width: 100%;
 
     padding: 14px 16px;
 
+    border: none;
+    outline: none;
+    background: transparent;
+
     border-radius: 10px;
 
     color: #b8c0cc;
-
     text-decoration: none;
 
-    transition: .25s;
+    transition: 0.25s;
 
     font-weight: 500;
+    font-size: 15px;
+    font-family: inherit;
+
+    text-align: left;
+    cursor: pointer;
 }
 
 .nav-item:hover {
-
-    background: rgba(255,255,255,.05);
-
+    background: rgba(255, 255, 255, 0.05);
     color: white;
 }
 
 .nav-item.active {
-
     background: #1b2430;
-
     color: white;
-
     border-left: 4px solid #00d9ff;
 }
 
 .sidebar-footer {
     color: #6f7884;
-    font-size: .8rem;
+    font-size: 0.8rem;
 }

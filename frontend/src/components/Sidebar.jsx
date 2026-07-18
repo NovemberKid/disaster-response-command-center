@@ -1,7 +1,6 @@
 import "./../styles/sidebar.css";
 
 function Sidebar() {
-
   function scrollToSection(id) {
     const section = document.getElementById(id);
 
@@ -15,15 +14,14 @@ function Sidebar() {
 
   return (
     <aside className="sidebar">
-
       <div className="sidebar-logo">
         <h2>DRCC</h2>
         <p>Mission Console</p>
       </div>
 
       <nav className="sidebar-nav">
-
         <button
+          type="button"
           className="nav-item active"
           onClick={() => scrollToSection("operations")}
         >
@@ -31,6 +29,7 @@ function Sidebar() {
         </button>
 
         <button
+          type="button"
           className="nav-item"
           onClick={() => scrollToSection("upload")}
         >
@@ -38,6 +37,7 @@ function Sidebar() {
         </button>
 
         <button
+          type="button"
           className="nav-item"
           onClick={() => scrollToSection("analytics")}
         >
@@ -45,6 +45,7 @@ function Sidebar() {
         </button>
 
         <button
+          type="button"
           className="nav-item"
           onClick={() => scrollToSection("reports")}
         >
@@ -52,18 +53,16 @@ function Sidebar() {
         </button>
 
         <button
+          type="button"
           className="nav-item"
-          onClick={() =>
-            alert("Settings module coming soon.")
-          }
+          onClick={() => alert("Settings module coming soon.")}
         >
           Settings
         </button>
-
       </nav>
-
     </aside>
   );
 }
 
 export default Sidebar;
+
